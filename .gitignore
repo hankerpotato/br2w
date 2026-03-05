@@ -1,0 +1,31 @@
+# Build artifacts
+*.o
+*.d
+br2-bootstrap
+br2-bootstrap.exe
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Generated files and directories
+out/
+br2-external-*/
+br2w
+
+# Buildroot directories
+buildroot-*/
+
+# Downloaded tarballs
+buildroot-*.tar.gz
+buildroot-*.tar.bz2
+buildroot-*.tar.xz
+
+# Test artifacts
+test_output/
+*.log
+

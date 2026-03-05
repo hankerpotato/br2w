@@ -1,0 +1,7 @@
+#ifndef BR2_BOOTSTRAP_H
+#define BR2_BOOTSTRAP_H
+
+#define BR2_VERSION "1.0.0"
+#define BR2_VER_DEFAULT "2024.05"
+
+#endif /* BR2_BOOTSTRAP_H */
